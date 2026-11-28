@@ -1,11 +1,12 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Activity, ArrowRight, Cpu, ShieldCheck, Layers } from "lucide-react";
+import { Activity, ArrowRight, Cpu, ShieldCheck, Layers, Bot, Sparkles, Terminal } from "lucide-react";
 
 const NODE_ICONS = [Layers, ShieldCheck, Cpu];
 
-export default function ArchitectureLab({ simulation }) {
+export default function ArchitectureLab({ simulation, mcpPrompts }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [selectedPrompt, setSelectedPrompt] = useState(mcpPrompts[0]);
   const current = simulation.modes[activeIndex];
 
   return (
@@ -13,8 +14,8 @@ export default function ArchitectureLab({ simulation }) {
       <div className="container">
         <div className="section-head-split">
           <div>
-            <span className="section-tag">INTERACTIVE BLUEPRINT // LIVE TOPOLOGY</span>
-            <h2>System Architecture Sandbox</h2>
+            <span className="section-tag">INTERACTIVE SANDBOX // LIVE TOPOLOGY &amp; MCP</span>
+            <h2>System Architecture &amp; AI Playground</h2>
           </div>
           <div className="lab-tabs" role="tablist">
             {simulation.modes.map((mode, idx) => {
@@ -99,6 +100,48 @@ export default function ArchitectureLab({ simulation }) {
               })}
             </motion.div>
           </AnimatePresence>
+
+          {/* Interactive Two-Tier MCP Architecture Assistant Demo */}
+          <div className="mcp-widget">
+            <div className="mcp-widget-head">
+              <div className="mcp-title">
+                <Bot size={16} className="accent-icon" />
+                <span>Ask Architecture Assistant (Two-Tier MCP Demo)</span>
+              </div>
+              <span className="mcp-savings-badge">
+                <Sparkles size={12} /> {selectedPrompt.tokensSaved}
+              </span>
+            </div>
+
+            <div className="mcp-prompt-pills">
+              {mcpPrompts.map((p) => (
+                <button
+                  key={p.id}
+                  onClick={() => setSelectedPrompt(p)}
+                  className={`mcp-pill ${selectedPrompt.id === p.id ? "active" : ""}`}
+                >
+                  {p.question}
+                </button>
+              ))}
+            </div>
+
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={selectedPrompt.id}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.22 }}
+                className="mcp-response-box"
+              >
+                <div className="mcp-tool-trace">
+                  <Terminal size={13} />
+                  <code>{selectedPrompt.toolCall}</code>
+                </div>
+                <p>{selectedPrompt.answer}</p>
+              </motion.div>
+            </AnimatePresence>
+          </div>
         </div>
       </div>
     </section>

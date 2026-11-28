@@ -1,10 +1,11 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight, Layers, X, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Layers, X, CheckCircle2, ArrowLeftRight } from "lucide-react";
 import SpotlightCard from "./SpotlightCard";
 
 export default function Projects({ projects, activeProject, setActiveProject }) {
   const [selectedFilter, setSelectedFilter] = useState("All");
+  const [viewMode, setViewMode] = useState("after");
   const filters = ["All", "Apple", "Gap Inc.", "DBS Bank", "TCS", "Independent"];
 
   const filtered =
@@ -86,8 +87,14 @@ export default function Projects({ projects, activeProject, setActiveProject }) 
                     ))}
                   </div>
 
-                  <button className="proj-inspect-btn" onClick={() => setActiveProject(project)}>
-                    <span>Inspect Scope &amp; Responsibilities</span>
+                  <button
+                    className="proj-inspect-btn"
+                    onClick={() => {
+                      setViewMode("after");
+                      setActiveProject(project);
+                    }}
+                  >
+                    <span>Inspect Before/After &amp; Scope</span>
                     <ArrowUpRight size={16} />
                   </button>
                 </SpotlightCard>
@@ -133,11 +140,35 @@ export default function Projects({ projects, activeProject, setActiveProject }) 
                 </button>
               </div>
 
-              <p className="modal-lead">{activeProject.summary}</p>
-
-              <div className="modal-highlight">
-                <strong>Architecture Note:</strong> {activeProject.architectureNote}
-              </div>
+              {/* Interactive Before vs After Transformation Toggle */}
+              {activeProject.beforeAfter && (
+                <div className="ba-switcher-box">
+                  <div className="ba-header">
+                    <span className="ba-label">
+                      <ArrowLeftRight size={14} /> Architecture Transformation
+                    </span>
+                    <div className="ba-pills">
+                      <button
+                        className={viewMode === "before" ? "active" : ""}
+                        onClick={() => setViewMode("before")}
+                      >
+                        Before
+                      </button>
+                      <button
+                        className={viewMode === "after" ? "active" : ""}
+                        onClick={() => setViewMode("after")}
+                      >
+                        After (Shipped)
+                      </button>
+                    </div>
+                  </div>
+                  <p className="ba-content">
+                    {viewMode === "before"
+                      ? activeProject.beforeAfter.before
+                      : activeProject.beforeAfter.after}
+                  </p>
+                </div>
+              )}
 
               <h4>Roles &amp; Responsibilities</h4>
               <ul className="modal-bullets">

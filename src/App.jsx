@@ -69,7 +69,10 @@ export default function App() {
           </div>
         </section>
 
-        <ArchitectureLab simulation={portfolioData.architectureSimulation} />
+        <ArchitectureLab
+          simulation={portfolioData.architectureSimulation}
+          mcpPrompts={portfolioData.mcpAssistantPrompts}
+        />
         <About profile={portfolioData.profile} education={portfolioData.education} awards={portfolioData.awards} />
         <Skills categories={portfolioData.skillCategories} />
         <Experience items={portfolioData.experience} />

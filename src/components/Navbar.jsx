@@ -8,7 +8,7 @@ export default function Navbar({ theme, toggleTheme, profile, onOpenCmd }) {
   const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 26, restDelta: 0.001 });
 
   const links = [
-    { label: "About", href: "#about" },
+    { label: "Workflow", href: "#about" },
     { label: "Stack", href: "#skills" },
     { label: "Experience", href: "#experience" },
     { label: "Projects", href: "#projects" },
@@ -35,6 +35,7 @@ export default function Navbar({ theme, toggleTheme, profile, onOpenCmd }) {
 
           <div className="dock-actions">
             <button className="cmd-trigger" onClick={onOpenCmd} title="Open Command Palette (Cmd+K)">
+              <span className="new-beacon" />
               <Command size={13} />
               <span>K</span>
             </button>

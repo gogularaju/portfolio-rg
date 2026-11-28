@@ -3,25 +3,49 @@ export const portfolioData = {
     name: "Raju Gogula",
     initials: "RG",
     role: "Senior Software Engineer at Apple",
-    eyebrow: "SYSTEMS ARCHITECTURE // FULL-STACK & DISTRIBUTED SYSTEMS",
+    eyebrow: "FULL-STACK & DISTRIBUTED SYSTEMS ARCHITECT",
     headlineLines: ["Engineering resilient", "systems at global", "scale."],
     subheadline:
-      "10+ years turning ambiguous product and technical challenges into clean, high-reliability architectures across enterprise platforms, global e-commerce, and digital banking.",
+      "10+ years turning complex product problems into high-throughput architectures across enterprise platforms, retail checkout, and digital banking.",
     location: "Hyderabad, India",
     email: "gogularaju3@gmail.com",
     linkedin: "https://www.linkedin.com/in/raju-gogula/",
-    github: "https://github.com/rajugogula",
-    availability: "Open to executive engineering & architectural discussions",
-    about: [
-      "I build scalable, resilient full-stack applications and distributed systems engineered for reliability and performance at global scale.",
-      "Currently a Senior Software Engineer at Apple, I drive end-to-end engineering solutions—taking ambiguous business and technical challenges from problem discovery and architecture through implementation and production.",
-      "Over 10+ years across Apple, Gap Inc., and DBS Bank, my work has spanned enterprise web platforms, high-traffic e-commerce checkouts, multi-market digital banking systems, and identity & access architecture. Whether re-engineering consumer retail flows, building micro-frontend banking journeys, or scaling distributed backend services and automated workflows, my focus remains on clean system design and measurable reliability."
-    ],
+    github: "https://github.com/gogularaju",
+    availability: "Open to executive engineering & architecture discussions",
     bentoStats: [
-      { id: "years", numeric: 10, suffix: "+", label: "Years in Production", sub: "Enterprise, Fintech & Retail", accent: "#38bdf8" },
-      { id: "orgs", numeric: 4, suffix: "", prefix: "0", label: "Global Engineering Orgs", sub: "Apple • Gap Inc. • DBS • TCS", accent: "#a855f7" },
-      { id: "quality", numeric: 90, suffix: "%+", label: "Test Coverage Bar", sub: "TDD / BDD & CI/CD Quality", accent: "#10b981" },
-      { id: "ownership", display: "E2E", label: "System Ownership", sub: "Discovery to Global Rollout", accent: "#f59e0b" }
+      { id: "years", numeric: 10, suffix: "+", label: "Years Shipping", sub: "Enterprise, Fintech & Retail", accent: "#38bdf8" },
+      { id: "orgs", numeric: 4, suffix: "", prefix: "0", label: "Global Orgs", sub: "Apple • Gap Inc. • DBS • TCS", accent: "#a855f7" },
+      { id: "quality", numeric: 90, suffix: "%+", label: "Test Coverage", sub: "Automated TDD & CI/CD Gates", accent: "#10b981" },
+      { id: "ownership", display: "E2E", label: "Ownership", sub: "Discovery to Global Rollout", accent: "#f59e0b" }
+    ],
+    workflowSteps: [
+      {
+        id: "discover",
+        step: "01",
+        title: "Ambiguity → Blueprint",
+        caption: "Deconstruct vague requirements into clean domain boundaries, API contracts, and modular UI states.",
+        metric: "Zero-to-One System Specs",
+        accent: "#38bdf8",
+        visualNodes: ["Product Problem", "Domain Boundaries", "API Contract"]
+      },
+      {
+        id: "harden",
+        step: "02",
+        title: "Zero-Trust & High Scale",
+        caption: "Isolate upstream services behind security proxies, OAuth 2.0 / OIDC policies, and fault-tolerant batch pipelines.",
+        metric: "99.99% Target Reliability",
+        accent: "#a855f7",
+        visualNodes: ["OAuth / OIDC Guard", "Node.js / Spring Edge", "Distributed Workers"]
+      },
+      {
+        id: "observe",
+        step: "03",
+        title: "Telemetry & Velocity",
+        caption: "Ship with 90%+ automated test coverage and real-time analytics instrumentation to measure every release.",
+        metric: "90%+ Automated Coverage",
+        accent: "#10b981",
+        visualNodes: ["Jest / Playwright CI", "Live Telemetry", "Measurable Lift"]
+      }
     ]
   },
 
@@ -69,12 +93,39 @@ export const portfolioData = {
     ]
   },
 
+  mcpAssistantPrompts: [
+    {
+      id: "mcp-tokens",
+      question: "How did you cut MCP server token overhead?",
+      toolCall: "lookup_architecture({ pattern: 'two-tier-mcp' })",
+      tokensSaved: "68% fewer prompt tokens",
+      answer:
+        "Replaced monolithic tool dumps with a two-tier lookup pattern: a lightweight index tool discovers relevant capabilities first, then fetches compressed schemas on demand with stripped semantic payloads."
+    },
+    {
+      id: "gap-proxy",
+      question: "How did you unify 4 retail brands at Gap Inc.?",
+      toolCall: "inspect_case_study({ org: 'Gap Inc.' })",
+      tokensSaved: "4 Brands • 1 Core Engine",
+      answer:
+        "Applied the Builder design pattern to compose brand-specific shipping, billing, and rewards flows over a shared React/Redux engine, shielded by a Node.js proxy layer that cut latency and hardened PII security."
+    },
+    {
+      id: "dbs-mfe",
+      question: "How did DBS Taiwan & Indonesia scale frontend teams?",
+      toolCall: "inspect_case_study({ org: 'DBS Bank' })",
+      tokensSaved: "90%+ Automated Test Bar",
+      answer:
+        "Decomposed consumer banking journeys into domain-isolated TypeScript Micro-Frontends with Redux-Saga orchestration, an org-wide Adobe Analytics wrapper, and strict 90%+ Jest/RTL coverage gates."
+    }
+  ],
+
   skillCategories: [
     {
       id: "frontend",
       index: "01",
       title: "Frontend & Micro-Frontends",
-      subtitle: "Modular UI systems, state orchestration & sub-second rendering",
+      subtitle: "Modular UI systems & sub-second rendering",
       glow: "rgba(56, 189, 248, 0.24)",
       skills: ["React.js", "TypeScript", "JavaScript (ES6+)", "Redux / RTK Query", "Redux-Saga", "Micro-Frontends (MFE)", "Styled Components", "HTML5 / CSS3"]
     },
@@ -82,7 +133,7 @@ export const portfolioData = {
       id: "backend",
       index: "02",
       title: "Backend & Distributed Systems",
-      subtitle: "High-throughput microservices, security proxies & batch pipelines",
+      subtitle: "High-throughput services & security proxies",
       glow: "rgba(168, 85, 247, 0.24)",
       skills: ["Java", "Spring Boot", "Node.js", "Python", "RESTful Microservices", "Distributed Batch Jobs", "API Proxy & Hardening", "System Architecture"]
     },
@@ -90,7 +141,7 @@ export const portfolioData = {
       id: "identity-ai",
       index: "03",
       title: "Identity, AI Tooling & Quality",
-      subtitle: "Zero-trust protocols, agentic workflows & automated verification",
+      subtitle: "Zero-trust protocols & agentic workflows",
       glow: "rgba(16, 185, 129, 0.24)",
       skills: ["OAuth 2.0", "OpenID Connect (OIDC)", "IAM Architecture", "Model Context Protocol (MCP)", "Agentic AI Workflows", "Jest & React Testing Library", "Playwright", "Sonar / Fortify CI"]
     }
@@ -104,12 +155,12 @@ export const portfolioData = {
       accent: "#38bdf8",
       role: "Senior Software Engineer",
       period: "Jan 2022 – Present",
-      summary: "Driving end-to-end architecture and production delivery for full-stack web applications and distributed backend workflows.",
+      impactChips: ["End-to-End Full-Stack Ownership", "High-Throughput Batch Pipelines", "Enterprise Platform Modernization"],
+      summary: "Architecting full-stack web applications and distributed backend workflows at global scale.",
       highlights: [
-        "Architect and deliver modular full-stack enterprise applications using React, RTK Query, Java, Spring, Node.js, and Python at global scale.",
-        "Partner directly with cross-functional stakeholders to clarify ambiguous operational requirements and ship resilient engineering solutions.",
-        "Design and optimize high-throughput backend microservices and automated batch pipelines for data reliability and system performance.",
-        "Drive frontend modernization, clean API contracts, and engineering quality standards across enterprise platforms."
+        "Architect and deliver modular full-stack applications using React, RTK Query, Java, Spring, Node.js, and Python.",
+        "Partner with cross-functional stakeholders to translate ambiguous requirements into resilient production systems.",
+        "Design and optimize automated batch pipelines and microservices for high-volume operational reliability."
       ],
       stack: ["React", "RTK Query", "TypeScript", "Java", "Spring", "Node.js", "Python"]
     },
@@ -120,11 +171,11 @@ export const portfolioData = {
       accent: "#a855f7",
       role: "Senior Software Engineer",
       period: "Jun 2021 – Jan 2022",
-      summary: "Re-engineered centralized shopping bag and checkout architecture powering Gap, Old Navy, Banana Republic, and Athleta.",
+      impactChips: ["4 Flagship Brands Unified", "Node.js Security Proxy", "Measurable Conversion Lift"],
+      summary: "Re-engineered centralized shopping bag and checkout flows across Gap, Old Navy, Banana Republic, and Athleta.",
       highlights: [
-        "Streamlined multi-brand checkout journeys across billing, shipping, payment, delivery dates, and loyalty reward redemption using React, Redux, and Node.js.",
-        "Applied the Builder design pattern to keep multi-brand checkout features modular, extensible, and maintainable.",
-        "Implemented a dedicated Node.js proxy server layer to strengthen API security, protect customer data, and reduce checkout latency—driving measurable conversion lift."
+        "Applied the Builder design pattern to modularize billing, shipping, payment, delivery dates, and loyalty rewards.",
+        "Implemented a Node.js proxy layer to harden API security, protect customer data, and reduce checkout latency."
       ],
       stack: ["React", "Redux", "Node.js", "JavaScript (ES6+)", "Builder Pattern", "REST APIs"]
     },
@@ -135,11 +186,11 @@ export const portfolioData = {
       accent: "#f43f5e",
       role: "Development Engineer",
       period: "Apr 2019 – Jun 2021",
-      summary: "Built Micro-Frontend consumer banking platforms for DBS Taiwan and greenfield digital credit card onboarding for DBS Indonesia.",
+      impactChips: ["90%+ Unit Test Coverage", "Micro-Frontend Architecture", "Org-Wide Analytics Framework"],
+      summary: "Built Micro-Frontend consumer banking for DBS Taiwan and greenfield credit card onboarding for DBS Indonesia.",
       highlights: [
-        "Delivered reusable Micro-Frontend modules for DBS digi-Taiwan across Account Summary (CASA), Foreign Exchange (FX), Remittance, Recurring Transfers, Loan Payments, and Investments.",
-        "Built the greenfield digital credit card onboarding platform for DBS digi-Indonesia from scratch while maintaining 90%+ automated unit test coverage.",
-        "Architected an organization-wide Adobe Analytics telemetry framework and led pull request reviews, CUG production rollouts, and global technical interviews."
+        "Delivered reusable MFE modules across CASA, FX, Remittance, Recurring Transfers, Loans, and Investments.",
+        "Built DBS Indonesia digital credit card onboarding from scratch and rolled out an org-wide Adobe Analytics framework."
       ],
       stack: ["React", "TypeScript", "Redux-Saga", "Micro-Frontends", "Styled Components", "Adobe Analytics", "Jest"]
     },
@@ -150,11 +201,11 @@ export const portfolioData = {
       accent: "#10b981",
       role: "System Engineer",
       period: "Jul 2016 – Mar 2019",
-      summary: "Developed healthcare auditing and pharmacy workflow single-page applications for US healthcare leaders Kaiser Permanente and McKesson.",
+      impactChips: ["2x Excellence Awards", "Code Security Warrior", "Hardware & Git Web Tooling"],
+      summary: "Built healthcare auditing and pharmacy workflow SPAs for Kaiser Permanente and McKesson.",
       highlights: [
-        "Built responsive medical record auditing interfaces for physicians (Kaiser Permanente) and an internal browser-based Bitbucket repository management utility.",
-        "Developed pharmacist dispensing and device management applications (McKesson) integrating barcode scanners, biometric readers, and receipt printers.",
-        "Earned 'On The Spot' and 'Special Initiative' excellence awards plus 'Code Security Warrior' certification."
+        "Developed clinical auditing interfaces and an internal browser-based Bitbucket repository management utility.",
+        "Integrated barcode scanners, biometric readers, and receipt printers into pharmacist web workflows."
       ],
       stack: ["React", "Redux", "AngularJS", "JavaScript (ES6)", "REST APIs", "Bootstrap", "Sonar"]
     }
@@ -171,13 +222,16 @@ export const portfolioData = {
       accent: "#38bdf8",
       period: "Jan 2022 – Present",
       title: "Enterprise Full-Stack Web & Workflow Automation Platform",
-      summary: "Modular full-stack web applications and automated backend workflows supporting large-scale enterprise operations.",
-      architectureNote: "Decoupled React + RTK Query frontend paired with Java/Spring and Python batch processing microservices for high-throughput operational reliability.",
+      summary: "Modular full-stack web applications and automated backend workflows supporting global enterprise operations.",
+      architectureNote: "Decoupled React + RTK Query frontend paired with Java/Spring and Python batch processing microservices.",
+      beforeAfter: {
+        before: "Fragmented manual workflows with coupled UI/backend release cycles.",
+        after: "Modular React + RTK Query edge with automated Java/Spring & Python batch pipelines."
+      },
       responsibilities: [
-        "Architecting and delivering end-to-end frontend interfaces and backend microservices with full ownership from discovery to production.",
+        "Architecting and delivering end-to-end frontend interfaces and backend microservices from discovery to production.",
         "Designing and optimizing automated batch jobs and data pipelines for high-volume operational reliability.",
-        "Partnering directly with cross-functional stakeholders to translate ambiguous business requirements into scalable engineering solutions.",
-        "Driving frontend modernization, modular API integrations, and engineering quality standards across internal platforms."
+        "Partnering with cross-functional stakeholders to turn ambiguous requirements into scalable solutions."
       ],
       tech: ["React", "RTK Query", "TypeScript", "Java", "Spring", "Node.js", "Python"]
     },
@@ -192,12 +246,15 @@ export const portfolioData = {
       period: "Jun 2021 – Jan 2022",
       title: "Unified Multi-Brand E-Commerce Checkout Platform",
       summary: "Centralized shopping bag and checkout architecture powering Gap, Old Navy, Banana Republic, and Athleta.",
-      architectureNote: "Builder design pattern for brand-specific checkout composition backed by a Node.js security proxy server to isolate upstream commerce APIs.",
+      architectureNote: "Builder design pattern for multi-brand composition backed by a Node.js security proxy server.",
+      beforeAfter: {
+        before: "Duplicated brand checkout logic and direct browser-to-upstream API exposure.",
+        after: "Single Builder-pattern checkout engine behind a hardened Node.js proxy with lower latency."
+      },
       responsibilities: [
-        "Enhancing core checkout modules including billing address, shipping address, payment details, delivery dates, and loyalty reward redemption.",
-        "Structuring modular, multi-brand checkout features using the Builder design pattern for maintainability and reuse.",
-        "Implementing a dedicated Node.js proxy server layer to strengthen API security, protect customer data, and reduce checkout latency.",
-        "Collaborating with product, UX, and backend commerce teams to drive measurable conversion lift across peak retail traffic."
+        "Modularized billing, shipping, payment, delivery dates, and loyalty reward redemption using the Builder pattern.",
+        "Implemented a Node.js proxy server layer to strengthen API security and reduce checkout latency.",
+        "Drove measurable conversion lift across peak retail traffic."
       ],
       tech: ["React", "Redux", "Node.js", "JavaScript (ES6+)", "Builder Pattern", "REST APIs"]
     },
@@ -211,13 +268,16 @@ export const portfolioData = {
       accent: "#f43f5e",
       period: "Apr 2019 – Jun 2021",
       title: "DBS digi-Taiwan Consumer Internet Banking (MFE)",
-      summary: "Consumer internet banking web application for DBS Taiwan built on Micro-Frontend (MFE) architecture.",
-      architectureNote: "Domain-isolated Micro-Frontends with shared TypeScript design primitives, Redux-Saga async orchestration, and 90%+ unit test coverage.",
+      summary: "Consumer internet banking web application for DBS Taiwan built on Micro-Frontend architecture.",
+      architectureNote: "Domain-isolated TypeScript Micro-Frontends with Redux-Saga orchestration and 90%+ test coverage.",
+      beforeAfter: {
+        before: "Tightly coupled banking modules slowing multi-squad feature delivery.",
+        after: "Independent Micro-Frontends across CASA, FX, Remittance, Loans & Investments with 90%+ coverage."
+      },
       responsibilities: [
-        "Developing reusable UI components and Micro-Frontends across Account Summary (CASA), Foreign Exchange (FX), Remittance, Recurring Transfers, Loan Payments, and Investments.",
-        "Integrating RESTful banking APIs and optimizing client-side application performance for high-volume customer traffic.",
-        "Writing comprehensive unit tests with Jest, Enzyme, and React Testing Library to maintain 90%+ code coverage.",
-        "Leading pull request reviews, Customer User Group (CUG) production rollouts, and technical knowledge-sharing huddles."
+        "Built reusable Micro-Frontend components across CASA, FX, Remittance, Recurring Transfers, Loans, and Investments.",
+        "Maintained 90%+ unit test coverage using Jest, Enzyme, and React Testing Library.",
+        "Led pull request reviews, CUG production rollouts, and team tech huddles."
       ],
       tech: ["React", "TypeScript", "Redux-Saga", "Micro-Frontends", "Styled Components", "Jest"]
     },
@@ -231,13 +291,16 @@ export const portfolioData = {
       accent: "#fb7185",
       period: "Apr 2019 – Jun 2021",
       title: "DBS digi-Indonesia Digital Credit Card Onboarding",
-      summary: "Greenfield digital credit card onboarding journey paired with an enterprise Adobe Analytics telemetry framework.",
-      architectureNote: "Zero-to-one React MFE onboarding funnel integrated with a standardized analytics wrapper for real-time funnel drop-off visibility.",
+      summary: "Greenfield digital credit card onboarding journey paired with an enterprise Adobe Analytics framework.",
+      architectureNote: "Zero-to-one React MFE onboarding funnel integrated with a standardized telemetry wrapper.",
+      beforeAfter: {
+        before: "Manual paper-heavy card origination with inconsistent funnel analytics.",
+        after: "Instant digital KYC onboarding with unified Adobe Analytics telemetry across squads."
+      },
       responsibilities: [
-        "Engineering end-to-end customer onboarding and KYC verification journeys using reusable React and Micro-Frontend components.",
-        "Designing and implementing an organization-wide Adobe Analytics telemetry framework to track funnel conversion and guide engineering teams on usage.",
-        "Integrating backend onboarding APIs and maintaining 90%+ automated unit test coverage across modules.",
-        "Conducting code reviews and knowledge transition sessions on React, testing frameworks, and analytics instrumentation."
+        "Engineered end-to-end customer onboarding and KYC verification journeys from scratch.",
+        "Designed an organization-wide Adobe Analytics telemetry framework to optimize funnel conversion.",
+        "Maintained 90%+ automated unit test coverage and mentored squads on instrumentation."
       ],
       tech: ["React", "TypeScript", "Redux", "Micro-Frontends", "Adobe Analytics", "React Testing Library"]
     },
@@ -251,13 +314,16 @@ export const portfolioData = {
       accent: "#10b981",
       period: "Jan 2018 – Mar 2019",
       title: "Healthcare Medical Records Auditing & Bitbucket Tooling",
-      summary: "Physician-facing medical record auditing SPA (Kaiser Permanente) and browser-based Git repository management tool.",
-      architectureNote: "Dual SPA workflow pairing clinical auditing views with REST-driven Bitbucket file creation, editing, and merge operations.",
+      summary: "Physician medical record auditing SPA (Kaiser Permanente) and browser-based Bitbucket repository tool.",
+      architectureNote: "Dual SPA workflow pairing clinical auditing views with REST-driven Bitbucket file operations.",
+      beforeAfter: {
+        before: "Manual medical record review and CLI-only repository file edits.",
+        after: "Streamlined React/Redux clinical audit SPA plus self-service Bitbucket web management."
+      },
       responsibilities: [
-        "Developing responsive medical record auditing interfaces for physicians using React, Redux, and AngularJS.",
-        "Building an internal web utility for creating, editing, merging, and deleting files directly in Bitbucket version-control repositories.",
-        "Consuming RESTful web services and ensuring seamless compatibility between frontend UI and server endpoints.",
-        "Participating in stand-ups and requirement workshops with business analysts and client stakeholders."
+        "Built responsive medical record auditing interfaces for physicians using React, Redux, and AngularJS.",
+        "Engineered an internal web utility to create, edit, merge, and delete files in Bitbucket repositories.",
+        "Consumed RESTful web services and maintained Sonar code quality standards."
       ],
       tech: ["React", "Redux", "AngularJS", "JavaScript", "REST APIs", "Bitbucket", "Sonar"]
     },
@@ -272,12 +338,15 @@ export const portfolioData = {
       period: "Jul 2016 – Dec 2017",
       title: "Pharmacy Dispensing & Hardware Integration Platform",
       summary: "Single-page pharmacy operations web application (McKesson) with peripheral hardware integrations.",
-      architectureNote: "Modular AngularJS SPA bridging browser workflows with local barcode scanners, biometric readers, and receipt printers.",
+      architectureNote: "Modular AngularJS SPA bridging browser workflows with barcode, biometric, and printer hardware.",
+      beforeAfter: {
+        before: "Disconnected desktop utilities for pharmacy security and peripheral hardware.",
+        after: "Unified browser SPA integrating barcode scanners, biometric readers, and receipt printers."
+      },
       responsibilities: [
-        "Working on major modules of the product including device management, security, and user profile.",
-        "Integrating peripheral hardware devices—including barcode scanners, receipt printers, and biometric readers—under the device module.",
-        "Consuming RESTful backend services and debugging client- and server-side issues prior to production releases.",
-        "Participating in discussions with business analysts, clients, and testing teams to refine enhancement requests."
+        "Developed core device management, security, and user profile modules for pharmacists.",
+        "Integrated barcode scanners, receipt printers, and biometric readers under the device module.",
+        "Collaborated with BAs, clients, and QA teams in Agile sprints."
       ],
       tech: ["Object-Oriented JS", "ES6", "AngularJS", "HTML5", "CSS3", "Bootstrap", "Hardware APIs"]
     },
@@ -291,11 +360,15 @@ export const portfolioData = {
       accent: "#f59e0b",
       period: "2026",
       title: "Token-Optimized MCP Server & Agentic AI Identity Architecture",
-      summary: "Reference architecture exploring low-overhead Model Context Protocol (MCP) servers and OAuth 2.0 / OIDC authorization for AI agents.",
-      architectureNote: "Two-tier progressive tool discovery with compressed schemas and RFC 8693 scoped token exchange to cut token overhead and enforce least-privilege access.",
+      summary: "Reference architecture exploring low-overhead MCP servers and OAuth 2.0 / OIDC authorization for AI agents.",
+      architectureNote: "Two-tier progressive tool discovery with compressed schemas and RFC 8693 scoped token exchange.",
+      beforeAfter: {
+        before: "Bloated MCP tool schemas burning context tokens with broad static credentials.",
+        after: "68% lower token overhead via two-tier discovery and scoped OAuth 2.0 / OIDC token exchange."
+      },
       responsibilities: [
-        "Designed a two-tier lookup pattern and stripped semantic payloads to minimize LLM context token consumption in MCP servers.",
-        "Modeled scoped OAuth 2.0 / OIDC token exchange and WebAuthn/Passkey patterns for governing autonomous agent tool execution.",
+        "Designed a two-tier lookup pattern and stripped semantic payloads to minimize LLM token overhead.",
+        "Modeled scoped OAuth 2.0 / OIDC token exchange and WebAuthn/Passkey patterns for AI agents.",
         "Built interactive conversational troubleshooting flows for real-time web application support."
       ],
       tech: ["Model Context Protocol (MCP)", "OAuth 2.0", "OIDC", "WebAuthn", "Node.js", "Python", "React"]

@@ -11,9 +11,9 @@ export default function CommandPalette({ isOpen, onClose, profile, projects, onS
   }, [isOpen]);
 
   const actions = [
-    { id: "nav-about", group: "Navigation", label: "Jump to Engineering Philosophy", icon: User, run: () => { document.getElementById("about")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
+    { id: "nav-about", group: "Navigation", label: "Jump to Visual Execution Workflow", icon: User, run: () => { document.getElementById("about")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
     { id: "nav-skills", group: "Navigation", label: "Jump to Technical Matrix & Stack", icon: Code2, run: () => { document.getElementById("skills")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
-    { id: "nav-exp", group: "Navigation", label: "Jump to Work Experience", icon: Briefcase, run: () => { document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
+    { id: "nav-exp", group: "Navigation", label: "Jump to Career Impact Timeline", icon: Briefcase, run: () => { document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
     { id: "nav-proj", group: "Navigation", label: "Jump to Case Studies", icon: FolderGit2, run: () => { document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" }); onClose(); } },
     { id: "act-email", group: "Quick Actions", label: copied ? "Copied Email Address!" : `Copy Email (${profile.email})`, icon: Mail, run: () => { navigator.clipboard.writeText(profile.email); setCopied(true); setTimeout(() => { setCopied(false); onClose(); }, 900); } },
     { id: "act-linkedin", group: "Quick Actions", label: "Open LinkedIn Profile", icon: ArrowUpRight, run: () => { window.open(profile.linkedin, "_blank", "noopener,noreferrer"); onClose(); } },

@@ -31,9 +31,7 @@ export default function AmbientCanvas({ theme }) {
       mouse.y = e.clientY;
       mouse.active = true;
     };
-    const handleMouseLeave = () => {
-      mouse.active = false;
-    };
+    const handleMouseLeave = () => { mouse.active = false; };
 
     window.addEventListener("resize", handleResize);
     window.addEventListener("mousemove", handleMouseMove);
