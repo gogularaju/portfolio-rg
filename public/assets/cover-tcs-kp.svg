@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" fill="#071310"/>
+  <rect x="110" y="95" width="250" height="130" rx="16" fill="#0D211C" stroke="#10B981" stroke-width="2"/>
+  <text x="235" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Clinical Audit SPA</text>
+  <text x="235" y="176" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="12">React + Redux + AngularJS</text>
+  <rect x="440" y="95" width="250" height="130" rx="16" fill="#0D211C" stroke="#38BDF8" stroke-width="2"/>
+  <text x="565" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Bitbucket Web UI</text>
+  <text x="565" y="176" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="12">Create • Edit • Merge API</text>
+</svg>

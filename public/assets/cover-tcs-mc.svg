@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" fill="#071214"/>
+  <rect x="100" y="95" width="240" height="130" rx="16" fill="#0D1F24" stroke="#34D399" stroke-width="2"/>
+  <text x="220" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Pharmacy Operations</text>
+  <text x="220" y="176" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="12">Security &amp; User Profile</text>
+  <path d="M340 160H440" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="440" y="95" width="260" height="130" rx="16" fill="#0D1F24" stroke="#38BDF8" stroke-width="2"/>
+  <text x="570" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Hardware Device Hub</text>
+  <text x="570" y="176" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="12">Barcode • Biometric • Printer</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" fill="#0B091A"/>
+  <circle cx="400" cy="160" r="190" fill="#A855F7" fill-opacity="0.08"/>
+  <rect x="85" y="70" width="180" height="180" rx="18" fill="#13102B" stroke="#A855F7" stroke-width="2"/>
+  <text x="175" y="125" text-anchor="middle" fill="#E9D5FF" font-family="monospace" font-size="14" font-weight="700">4 RETAIL BRANDS</text>
+  <text x="175" y="155" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">Gap • Old Navy</text>
+  <text x="175" y="178" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">Banana Republic</text>
+  <text x="175" y="201" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">Athleta</text>
+  <path d="M265 160H330" stroke="#A855F7" stroke-width="2.5"/>
+  <rect x="330" y="95" width="150" height="130" rx="18" fill="#13102B" stroke="#38BDF8" stroke-width="2"/>
+  <text x="405" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Builder UI</text>
+  <text x="405" y="176" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="12">Cart &amp; Checkout</text>
+  <path d="M480 160H545" stroke="#10B981" stroke-width="2.5"/>
+  <rect x="545" y="95" width="170" height="130" rx="18" fill="#13102B" stroke="#10B981" stroke-width="2"/>
+  <text x="630" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Node.js Proxy</text>
+  <text x="630" y="176" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="12">PII &amp; API Shield</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" fill="#070D19"/>
+  <g stroke="#38BDF8" stroke-opacity="0.14">
+    <path d="M0 80H800M0 160H800M0 240H800M160 0V320M320 0V320M480 0V320M640 0V320"/>
+  </g>
+  <rect x="90" y="95" width="160" height="130" rx="18" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="170" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700">React + RTK</text>
+  <text x="170" y="178" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="12">Modular UI Edge</text>
+  <path d="M250 160H320" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <rect x="320" y="95" width="160" height="130" rx="18" fill="#0F172A" stroke="#818CF8" stroke-width="2"/>
+  <text x="400" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700">Java / Spring</text>
+  <text x="400" y="178" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="12">Core Microservices</text>
+  <path d="M480 160H550" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <rect x="550" y="95" width="160" height="130" rx="18" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <text x="630" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700">Python Batch</text>
+  <text x="630" y="178" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="12">Automated Pipelines</text>
+</svg>

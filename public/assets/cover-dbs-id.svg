@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <rect width="800" height="320" fill="#120910"/>
+  <rect x="110" y="95" width="240" height="130" rx="16" fill="#1F101B" stroke="#FB7185" stroke-width="2"/>
+  <text x="230" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Credit Card KYC</text>
+  <text x="230" y="176" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="12">Greenfield MFE Funnel</text>
+  <path d="M350 160H450" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <rect x="450" y="95" width="240" height="130" rx="16" fill="#1F101B" stroke="#38BDF8" stroke-width="2"/>
+  <text x="570" y="152" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="700">Adobe Analytics</text>
+  <text x="570" y="176" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="12">Org Telemetry Framework</text>
+</svg>
